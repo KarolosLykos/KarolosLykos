@@ -3,7 +3,7 @@
 **A software engineer from Greece who loves building tools that live in the terminal and talk to the real world:** TUIs, CLIs and smart-home SDKs, mostly in Go.
 
 * 🖥️  Portfolio: [karoloslykos.com](https://karoloslykos.com)
-* 💡  Currently building [huesdk](https://github.com/KarolosLykos/huesdk), the complete Philips Hue developer kit for Go
+* 💡  Currently building Go developer kits for the smart home: [huesdk](https://github.com/KarolosLykos/huesdk) for Philips Hue and [roborocksdk](https://github.com/KarolosLykos/roborocksdk) for Roborock vacuums
 * 🐧  Linux user, terminal dweller
 * 🧠  Learning Kubernetes and Zig
 * 🤝  Open to collaborating on open-source Go projects
@@ -12,7 +12,8 @@
 
 | | Project | What it does |
 | --- | --- | --- |
-| 💡 | [**huesdk**](https://github.com/KarolosLykos/huesdk) | Philips Hue for Go: a full CLIP v2 library, a CLI, a terminal UI and an MCP server on the way |
+| 💡 | [**huesdk**](https://github.com/KarolosLykos/huesdk) | Philips Hue for Go: a full CLIP v2 library, a CLI, a terminal UI and an MCP server, so you can just ask your AI |
+| 🧹 | [**roborocksdk**](https://github.com/KarolosLykos/roborocksdk) | Roborock vacuums for Go, over your own network: a dependency-free library, a CLI, a terminal UI and an MCP server |
 | 🖥️ | [**hackertea**](https://github.com/KarolosLykos/hackertea) | A sleek Hacker News reader for your terminal, built with Bubble Tea |
 | 🤖 | [**switchbot**](https://github.com/KarolosLykos/switchbot) | Control SwitchBot Bots from Go over Bluetooth LE, no cloud or hub needed |
 | 📊 | [**archista**](https://github.com/KarolosLykos/archista) | An i3-compatible status bar: date, sound, media, Bluetooth and more |
